@@ -1,0 +1,10 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/leaderboard/route.js")
+R.c("server/chunks/capitol-gains_src_app_api_leaderboard_route_ts_07af.wl._.js")
+R.c("server/chunks/0asm_next_0bw7~7q._.js")
+R.c("server/chunks/0asm_@supabase_postgrest-js_dist_index_mjs_09q6xak._.js")
+R.c("server/chunks/0asm_@supabase_auth-js_dist_module_0b_b48y._.js")
+R.c("server/chunks/0asm_0jmglwh._.js")
+R.c("server/chunks/[root-of-the-server]__0jk69ze._.js")
+R.c("server/chunks/capitol-gains__next-internal_server_app_api_leaderboard_route_actions_0argxgc.js")
+R.m("[project]/capitol-gains/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/capitol-gains/src/app/api/leaderboard/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/capitol-gains/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/capitol-gains/src/app/api/leaderboard/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports
